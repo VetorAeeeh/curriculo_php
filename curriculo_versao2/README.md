@@ -44,7 +44,7 @@ git init
 git add .
 git commit -m "Versão inicial do Gerador de Currículo (v1 e v2)"
 git branch -M main
-git remote add origin https://github.com/SEU_USUARIO/gerador-curriculo-php.git
+git remote add origin https://github.com/VetorAeeeh/curriculo_php.git
 git push -u origin main
 ```
 
@@ -60,9 +60,9 @@ git push -u origin main
 - **Mobicare.** Criando projetos com boas práticas de UX. Disponível em: https://medium.com/mobicareofficial/criando-projetos-com-boas-pr%C3%A1ticas-de-ux-1fa5d0656b76.
 
 ## 👨‍💻 Autor
-**Seu Nome Aqui**  
+**Victor Tkacz**  
 Disciplina: *Programação Web*  
-Instituição: *[Nome da sua instituição ou curso]*  
+Instituição: *Unipar - Universidade Paranaense*  
 Data: *Novembro de 2025*
 
 ## 📄 Licença

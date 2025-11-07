@@ -60,9 +60,9 @@ git push -u origin main
 - **Mobicare.** Criando projetos com boas práticas de UX. Disponível em: https://medium.com/mobicareofficial/criando-projetos-com-boas-pr%C3%A1ticas-de-ux-1fa5d0656b76.
 
 ## 👨‍💻 Autor
-**Seu Nome Aqui**  
+**Victor Tkacz**  
 Disciplina: *Programação Web*  
-Instituição: *[Nome da sua instituição ou curso]*  
+Instituição: *Unipar - Universidade Paranaense*  
 Data: *Novembro de 2025*
 
 ## 📄 Licença
