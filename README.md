@@ -44,7 +44,7 @@ git init
 git add .
 git commit -m "Versão inicial do Gerador de Currículo (v1 e v2)"
 git branch -M main
-git remote add origin https://github.com/SEU_USUARIO/gerador-curriculo-php.git
+git remote add origin https://github.com/VetorAeeeh/gerador-curriculo-php.git
 git push -u origin main
 ```
 
